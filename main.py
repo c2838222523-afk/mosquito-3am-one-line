@@ -1,17 +1,16 @@
-"""Write the mosquito's one line to /output/entry.txt.
+"""Mosquito one-line entry, revised in two steps.
 
-Revision v5: v4 had the mosquito on the bedside lamp at 3:07 a.m.
-biting the left ankle and taking a bow after the victim slapped
-themselves. v5 sharpens the turn: the self-slap becomes applause
-for the mosquito's solo, keeping the smug voice tighter and the
-punchline last. 98 characters, inside the 100-character limit.
+Revision notes: I wanted the joke to land on precision rather than
+generic buzzing, so the line pins an exact 3 a.m. minute, a specific
+perch in the bedroom, and an exact bite spot on the ankle bone. The
+smug turn is the dodge: the mosquito is not just feeding, it is
+enjoying outplaying the swat. Keeping it under 100 characters forces
+every detail to earn its place.
 """
+
 import os
 
-LINE = (
-    "3:07 a.m. on your bedside lamp, I bit your left ankle; "
-    "you applauded my solo by slapping yourself."
-)
+LINE = "3:03 a.m.: from your bedroom mirror, I bit your left ankle bone, then smugly dodged your swat."
 
 assert 1 <= len(LINE) <= 100, len(LINE)
 assert "\n" not in LINE
