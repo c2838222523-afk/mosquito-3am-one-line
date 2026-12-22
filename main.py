@@ -1,15 +1,16 @@
 """Write the mosquito's one line to /output/entry.txt.
 
-Revision: v1 was a template any night could use. v2 names a precise
-time (3:07 a.m.), a specific perch (the phone charger), and a precise
-bite spot (left earlobe), and gives the mosquito a smug reviewer's
-voice. 97 characters, inside the 100 limit.
+Revision v3: v2 had the mosquito parked on the phone charger, biting
+the left earlobe and leaving a smug five-stars review. v3 changes the
+premise entirely: the mosquito waits on the ceiling-fan blade at
+3:12 a.m., bites between the toes, and the turn is that it beat the
+alarm the victim set. 94 characters, inside the 100 limit.
 """
 import os
 
 LINE = (
-    "3:07 a.m., parked on your phone charger, I bit your left "
-    "earlobe — five stars, would haunt again."
+    "3:12 a.m., from your ceiling-fan blade I bit between your "
+    "toes — you set the alarm, I beat it."
 )
 
 assert 1 <= len(LINE) <= 100, len(LINE)
