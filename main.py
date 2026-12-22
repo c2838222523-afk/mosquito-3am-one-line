@@ -1,16 +1,16 @@
 """Write the mosquito's one line to /output/entry.txt.
 
-Revision v3: v2 had the mosquito parked on the phone charger, biting
-the left earlobe and leaving a smug five-stars review. v3 changes the
-premise entirely: the mosquito waits on the ceiling-fan blade at
-3:12 a.m., bites between the toes, and the turn is that it beat the
-alarm the victim set. 94 characters, inside the 100 limit.
+Revision v5: v4 had the mosquito on the bedside lamp at 3:07 a.m.
+biting the left ankle and taking a bow after the victim slapped
+themselves. v5 sharpens the turn: the self-slap becomes applause
+for the mosquito's solo, keeping the smug voice tighter and the
+punchline last. 98 characters, inside the 100-character limit.
 """
 import os
 
 LINE = (
-    "3:12 a.m., from your ceiling-fan blade I bit between your "
-    "toes — you set the alarm, I beat it."
+    "3:07 a.m. on your bedside lamp, I bit your left ankle; "
+    "you applauded my solo by slapping yourself."
 )
 
 assert 1 <= len(LINE) <= 100, len(LINE)
